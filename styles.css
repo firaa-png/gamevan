@@ -1,0 +1,60 @@
+/* Mobile-first responsive styles for Match-3 game (sandy theme) */
+:root{
+  --bg:#f4e7d2;
+  --panel:#ffffff;
+  --accent:#ff7b6b;
+  --cell-gap:8px;
+}
+:root{
+  --bg:#f4e7d2;
+  --panel:#ffffff;
+  --accent:#ff7b6b;
+  --cell-gap:8px;
+}
+/* Word Search pink theme */
+:root{
+  --bg: #ffeef6;
+  --card: #fff;
+  --accent: #ff4d9d;
+  --muted: #f7dfe8;
+  --text: #4a2a3a;
+}
+:root{
+  --bg: #ffeef6;
+  --card: #fff;
+  --accent: #ff4d9d;
+  --muted: #f7dfe8;
+  --text: #4a2a3a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family: "Poppins", Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; background:var(--bg); display:flex; align-items:center; justify-content:center; padding:16px}
+.container{width:100%; max-width:720px;}
+.header{text-align:center; margin-bottom:12px}
+.title{font-size:28px; color:var(--accent); margin-bottom:6px}
+.subtitle{color:var(--text); font-weight:600}
+.main{display:flex; gap:18px; align-items:flex-start}
+.wordlist{width:180px; background:var(--card); padding:14px; border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,0.06)}
+.wordlist h3{color:var(--accent); margin-bottom:8px}
+.wordlist ul{list-style:none; padding-left:0}
+.wordlist li{background:var(--muted); padding:8px 10px; border-radius:8px; margin-bottom:8px; color:var(--text); font-weight:700}
+.wordlist button{width:100%; margin-top:8px; padding:8px; border-radius:8px; border:none; background:var(--accent); color:white}
+.grid-area{flex:1; display:flex; justify-content:center}
+.grid{width:100%; max-width:480px; aspect-ratio:1; background:var(--card); padding:10px; border-radius:14px; display:grid; grid-template-columns: repeat(10, 1fr); gap:8px; box-shadow:0 8px 30px rgba(0,0,0,0.06); touch-action:none}
+.cell{background:#fff; border-radius:8px; display:flex; align-items:center; justify-content:center; font-weight:800; color:var(--accent); font-size:20px; user-select:none}
+.cell.selected{background:linear-gradient(90deg,var(--accent),#ff88b4); color:white}
+.cell.found{background:linear-gradient(90deg,#9df2c7,#60e0a6); color:#064e3b}
+.overlay{position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,0.45)}
+.overlay.hidden{display:none}
+.card{background:var(--card); padding:16px; border-radius:12px; text-align:center}
+
+@media (max-width:720px){
+  .main{flex-direction:column; align-items:center}
+  .wordlist{width:100%; max-width:360px}
+  .grid{max-width:360px; grid-template-columns: repeat(8, 1fr)}
+}
+
+@media (max-width:420px){
+  .grid{max-width:320px; grid-template-columns: repeat(7, 1fr); gap:6px}
+  .cell{font-size:16px}
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Tebak Kata - Word Search</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div class="container">
+		<header class="header">
+			<h1 class="title">Tebak Kata</h1>
+			<p class="subtitle">Temukan 4 Brand Makeup Lokal dibawah ini!</p>
+		</header>
+
+		<main class="main">
+			<aside class="wordlist">
+				<h3>Daftar Kata</h3>
+				<ul id="words"></ul>
+				<button id="restart">Restart</button>
+			</aside>
+
+			<section class="grid-area">
+				<div id="grid" class="grid" role="application" aria-label="Puzzle letter grid"></div>
+			</section>
+		</main>
+
+		<div id="overlay" class="overlay hidden">
+			<div class="card">
+				<h2 id="overlay-title">Selesai!</h2>
+				<p id="overlay-text">Anda menemukan semua kata.</p>
+				<button id="overlay-restart">Main Lagi</button>
+			</div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
